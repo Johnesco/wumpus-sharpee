@@ -237,7 +237,7 @@ below was gate-checked and played, and the compiled map was diffed against the
 | Form | Verdict |
 |---|---|
 | A `create` block with no kind noun | Refused — `analysis.missing-kind-noun`. The slime pit, the bow and the note each needed `a thing`. The only change 4.0 forced. |
-| `create the Cistern, a room, cavern` | Works. The kind line folds onto the `create` line (ADR-362). |
+| `create the Cistern, a room, cavern` | Worked on Chord 4.0 to 4.1 (ADR-362). Refused from Chord 4.3.0 (Sharpee 5.8.0, ADR-410: `parse.removed-folded-kind`). The `create` line now holds the name and its `aka` words, and the kind goes on the next line: `create the Cistern aka cistern` / `  a room, cavern` (#4). |
 | A region `exits` table (ADR-360 D3) | Works, and is now the whole map. Rows are `the Room: east to the X, south to the Y`; reverses are inferred exactly as for room exit lines. A room joins with `in the Cave`. |
 | `on every turn while the player is in it` on a trait, with a per-room `phrase tunnels:` override | Works. One daemon on the trait prints each room's own tunnel list, replacing 25 `when the player is in …` lines. The trait needs a story-level default `tunnels:` phrase or it is `analysis.missing-phrase`. |
 | `after the player entering` on a **trait** | Compiles and **never fires**. The same clause on a room block binds to arrival; on a trait it routes as the `entering` action's interceptor (entering a thing), so a room composing the trait is never notified. Nothing warns. |

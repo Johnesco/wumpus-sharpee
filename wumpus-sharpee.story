@@ -84,7 +84,8 @@ story
 ## Rooms that only ever receive tunnels have no row.
 ## =========================================================================
 
-create the Cave, a region
+create the Cave
+  a region
   exits
     the Cistern: east to the Font, southeast to the Sump
     the Font: east to the Flue, south to the Sump
@@ -139,9 +140,9 @@ define trait cavern
   end on
 end trait
 
-create the Cistern, a room, cavern
+create the Cistern aka cistern
+  a room, cavern
   in the Cave
-  aka cistern
   phrase tunnels:
     Tunnels lead east and southeast.
 
@@ -158,9 +159,9 @@ create the Cistern, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead east and southeast.
 
-create the Font, a room, cavern
+create the Font aka font, basin
+  a room, cavern
   in the Cave
-  aka font, basin
   phrase tunnels:
     Tunnels lead east, south and west.
 
@@ -178,9 +179,9 @@ create the Font, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead east, south and west.
 
-create the Flue, a room, cavern
+create the Flue aka flue, chimney shaft
+  a room, cavern
   in the Cave
-  aka flue, chimney shaft
   phrase tunnels:
     Tunnels lead east, south and west.
 
@@ -198,9 +199,9 @@ create the Flue, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead east, south and west.
 
-create the Rift, a room, cavern
+create the Rift aka rift, seam
+  a room, cavern
   in the Cave
-  aka rift, seam
   phrase tunnels:
     Tunnels lead east, southeast, south and west.
 
@@ -217,9 +218,9 @@ create the Rift, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead east, southeast, south and west.
 
-create the Eyrie, a room, cavern
+create the Eyrie aka eyrie, nest
+  a room, cavern
   in the Cave
-  aka eyrie, nest
   phrase tunnels:
     Tunnels lead south and west.
 
@@ -236,9 +237,9 @@ create the Eyrie, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead south and west.
 
-create the Bone Shelf, a room, cavern
+create the Bone Shelf aka shelf, bones, bone
+  a room, cavern
   in the Cave
-  aka shelf, bones, bone
   phrase tunnels:
     Tunnels lead east and south.
 
@@ -256,9 +257,9 @@ create the Bone Shelf, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead east and south.
 
-create the Sump, a room, cavern
+create the Sump aka sump
+  a room, cavern
   in the Cave
-  aka sump
   phrase tunnels:
     Tunnels lead north, east, west and northwest.
 
@@ -275,9 +276,9 @@ create the Sump, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead north, east, west and northwest.
 
-create the Crooked Stair, a room, cavern
+create the Crooked Stair aka stair, crooked, steps
+  a room, cavern
   in the Cave
-  aka stair, crooked, steps
   phrase tunnels:
     Tunnels lead north, east, southeast and west.
 
@@ -294,9 +295,9 @@ create the Crooked Stair, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead north, east, southeast and west.
 
-create the Dry Vault, a room, cavern
+create the Dry Vault aka vault, dry
+  a room, cavern
   in the Cave
-  aka vault, dry
   phrase tunnels:
     Tunnels lead north, south and west.
 
@@ -313,9 +314,9 @@ create the Dry Vault, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead north, south and west.
 
-create the Chimney, a room, cavern
+create the Chimney aka chimney
+  a room, cavern
   in the Cave
-  aka chimney
   phrase tunnels:
     Tunnels lead north, south and northwest.
 
@@ -332,9 +333,9 @@ create the Chimney, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead north, south and northwest.
 
-create the Weeping Gallery, a room, cavern
+create the Weeping Gallery aka gallery, weeping
+  a room, cavern
   in the Cave
-  aka gallery, weeping
   phrase tunnels:
     Tunnels lead north, southeast and south.
 
@@ -351,9 +352,9 @@ create the Weeping Gallery, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead north, southeast and south.
 
-create the Throat, a room, cavern
+create the Throat aka throat, gullet passage
+  a room, cavern
   in the Cave
-  aka throat, gullet passage
   phrase tunnels:
     Tunnels lead east, southeast and south.
 
@@ -370,9 +371,9 @@ create the Throat, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead east, southeast and south.
 
-create the Scree Fall, a room, cavern
+create the Scree Fall aka scree, fall
+  a room, cavern
   in the Cave
-  aka scree, fall
   phrase tunnels:
     Tunnels lead east and west.
 
@@ -389,9 +390,9 @@ create the Scree Fall, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead east and west.
 
-create the Anvil, a room, cavern
+create the Anvil aka anvil
+  a room, cavern
   in the Cave
-  aka anvil
   phrase tunnels:
     Tunnels lead north, east, south, west and northwest.
 
@@ -409,9 +410,9 @@ create the Anvil, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead north, east, south, west and northwest.
 
-create the Cold Seep, a room, cavern
+create the Cold Seep aka seep, cold
+  a room, cavern
   in the Cave
-  aka seep, cold
   phrase tunnels:
     Tunnels lead north and west.
 
@@ -428,9 +429,9 @@ create the Cold Seep, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead north and west.
 
-create the Bellows, a room, cavern
+create the Bellows aka bellows, slot
+  a room, cavern
   in the Cave
-  aka bellows, slot
   phrase tunnels:
     Tunnels lead north, east and south.
 
@@ -448,9 +449,9 @@ create the Bellows, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead north, east and south.
 
-create the Larder, a room, cavern
+create the Larder aka larder
+  a room, cavern
   in the Cave
-  aka larder
   phrase tunnels:
     Tunnels lead north, east, south, west and northwest.
 
@@ -468,9 +469,9 @@ create the Larder, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead north, east, south, west and northwest.
 
-create the Drum, a room, cavern
+create the Drum aka drum
+  a room, cavern
   in the Cave
-  aka drum
   phrase tunnels:
     Tunnels lead south, west and northwest.
 
@@ -487,9 +488,9 @@ create the Drum, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead south, west and northwest.
 
-create the Dead Well, a room, cavern
+create the Dead Well aka well, dead well, shaft
+  a room, cavern
   in the Cave
-  aka well, dead well, shaft
   phrase tunnels:
     Tunnels lead north, east, southeast and south.
 
@@ -507,9 +508,9 @@ create the Dead Well, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead north, east, southeast and south.
 
-create the Shambles, a room, cavern
+create the Shambles aka shambles
+  a room, cavern
   in the Cave
-  aka shambles
   phrase tunnels:
     Tunnels lead south and west.
 
@@ -526,9 +527,9 @@ create the Shambles, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead south and west.
 
-create the Cellar, a room, cavern
+create the Cellar aka cellar
+  a room, cavern
   in the Cave
-  aka cellar
   phrase tunnels:
     Tunnels lead north and east.
 
@@ -545,9 +546,9 @@ create the Cellar, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead north and east.
 
-create the Mire, a room, cavern
+create the Mire aka mire, mud
+  a room, cavern
   in the Cave
-  aka mire, mud
   phrase tunnels:
     Tunnels lead north and west.
 
@@ -564,9 +565,9 @@ create the Mire, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead north and west.
 
-create the Gullet, a room, cavern
+create the Gullet aka gullet
+  a room, cavern
   in the Cave
-  aka gullet
   phrase tunnels:
     Tunnels lead north and east.
 
@@ -583,9 +584,9 @@ create the Gullet, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead north and east.
 
-create the Rookery, a room, cavern
+create the Rookery aka rookery
+  a room, cavern
   in the Cave
-  aka rookery
   phrase tunnels:
     Tunnels lead north, east and west.
 
@@ -602,9 +603,9 @@ create the Rookery, a room, cavern
   phrase detail while the hunter is waking:
     Tunnels lead north, east and west.
 
-create the Deep, a room, cavern
+create the Deep aka deep
+  a room, cavern
   in the Cave
-  aka deep
   phrase tunnels:
     Tunnels lead north, west and northwest.
 
@@ -626,14 +627,15 @@ create the Deep, a room, cavern
 ## THE HAZARDS - placed by the start block, never by hand.
 ## =========================================================================
 
-create the wumpus, a person, proper, concealed
+create the wumpus
+  a person, proper, concealed
   pronouns it
   states: sleeping, shot
 
   Vast, and blind, and in no hurry whatsoever.
 
-create the slime pit, a thing, scenery, concealed
-  aka pit, slime, hole
+create the slime pit aka pit, slime, hole
+  a thing, singular, scenery, concealed
 
   A hole that goes down considerably further than sound does.
 
@@ -646,10 +648,10 @@ create the slime pit, a thing, scenery, concealed
 ## per visit, never three; `each` finds the one room that is at that rung
 ## and has the player in it.
 
-create the hunter, a person
+create the hunter aka me, myself, self
+  a person
   playable
   states: waking, awake
-  aka me, myself, self
   starts in the Cistern
   carries the bow
   carries the note
@@ -668,15 +670,15 @@ create the hunter, a person
 
   Lean, out of work, and a long way underground.
 
-create the bow, a thing
-  aka arrow, arrows, quiver, shortbow
+create the bow aka arrow, arrows, quiver, shortbow
+  a thing, singular
   readable
 
   A short bow, drawn smooth at the grip by somebody else's hands, and one
   arrow. There was never more than one arrow.
 
-create the note, a thing
-  aka paper, scrap, rules, instructions
+create the note aka paper, scrap, rules, instructions
+  a thing, singular
   readable
 
   A scrap of oiled paper, folded to the size of a palm, carried by every

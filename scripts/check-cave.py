@@ -66,9 +66,9 @@ def rooms_in(text, thing):
 
 
 def blocks(source):
-    """`create the <Room>, a room` blocks, by room name."""
+    """`create the <Room>` blocks whose kind line is `a room`, by room name."""
     found = {}
-    for m in re.finditer(r"^create the ([^\n,]+), a room\b.*?(?=^\S)", source, re.S | re.M):
+    for m in re.finditer(r"^create the ([^\n]+?)(?: aka [^\n]*)?\n  a room\b.*?(?=^\S)", source, re.S | re.M):
         found[m.group(1)] = m.group(0)
     return found
 
